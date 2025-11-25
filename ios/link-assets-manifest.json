@@ -1,0 +1,13 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/icomoon.ttf",
+      "sha1": "b1145cfe79071ad4f615ce4eaea88253d4306ded"
+    },
+    {
+      "path": "assets/fonts/selection.json",
+      "sha1": "b1f0fc20fd021f719c046aa7ad860ed1ee14cf1f"
+    }
+  ]
+}
